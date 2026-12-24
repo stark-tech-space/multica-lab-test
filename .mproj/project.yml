@@ -1,0 +1,3 @@
+preset: lab
+holdout: false
+setup_as_root: false
